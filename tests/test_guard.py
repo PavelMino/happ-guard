@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0
-# Copyright 2026 Happ Guard contributors
+# Copyright 2026–2027 PavelMino
 """Офлайн-проверки. Не требуют sudo и не меняют сетевые настройки."""
 import contextlib
 import io

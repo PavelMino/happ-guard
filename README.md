@@ -320,6 +320,8 @@ resolvectl status
 
 ## Лицензия и справка
 
+Copyright 2026–2027 PavelMino
+
 Код и документация проекта распространяются по [Apache License 2.0](LICENSE). Happ, Xray, подписки и файлы геобаз в архив не входят.
 
 - [Маршрутизация Happ и поля Proxy](https://www.happ.su/main/ru/dev-docs/routing)

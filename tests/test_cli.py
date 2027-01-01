@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0
-# Copyright 2026 Happ Guard contributors
+# Copyright 2026–2027 PavelMino
 """Проверки команд без root, доступа к внешней сети и чтения профиля пользователя."""
 import contextlib
 import io

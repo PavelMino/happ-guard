@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: Apache-2.0
-# Copyright 2026 Happ Guard contributors
+# Copyright 2026–2027 PavelMino
 """Build a source ZIP from an explicit list. Never traverse the local checkout."""
 import ast
 import hashlib

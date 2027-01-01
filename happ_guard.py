@@ -1,6 +1,6 @@
 #!/usr/bin/python3 -I
 # SPDX-License-Identifier: Apache-2.0
-# Copyright 2026 Happ Guard contributors
+# Copyright 2026–2027 PavelMino
 """Выборочная защита соединений для Happ в режиме TUN на Ubuntu.
 Перед установкой выполните /usr/bin/python3 -I happ_guard.py inspect без sudo.
 Инструкция, ограничения и восстановление сети описаны в README.md."""
